@@ -55,11 +55,19 @@ const projects = [
   },
   {
     id: "03",
-    title: "Weather App",
-    desc:  "Browser-based weather application that fetches and displays real-time conditions using a public weather API. Built with vanilla JavaScript.",
-    category: ["Frontend"],
-    tech:     ["JavaScript", "HTML", "CSS", "API"],
-    github:   "https://github.com/khushpal-cipher/Weather-app",
+    title: "Peakfuel",
+    desc:  "Search visibility monitor for quick-commerce brands. Crawls 2,016 searches across stores, keywords and days, checks its own data before trusting it, and answers questions in plain English with read-only SQL. Live demo on Vercel.",
+    category: ["Full-Stack", "ML/AI"],
+    tech:     ["Python", "SQLite", "LLM", "Data"],
+    github:   "https://github.com/khushpal-cipher/netr-takehome",
+  },
+  {
+    id: "04",
+    title: "AI Reviewer Benchmark",
+    desc:  "Harness that runs three AI PR reviewers on the same eight code changes and grades every claim against what the code actually does. 33 reviews scored per claim, with the scoring rules frozen before grading.",
+    category: ["ML/AI"],
+    tech:     ["Python", "Benchmark", "CLI"],
+    github:   "https://github.com/khushpal-cipher/ai-reviewer-benchmark",
   },
 ];
 
